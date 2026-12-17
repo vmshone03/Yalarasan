@@ -1,0 +1,6 @@
+{
+  "name": "Yalarasan",
+  "description": "Mobile portal and Tamil news reader for www.yalarasan.lk covering Sri Lanka, India, world news, sports, cinema, and community updates.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

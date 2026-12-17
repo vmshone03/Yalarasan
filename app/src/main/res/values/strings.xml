@@ -1,0 +1,78 @@
+<resources>
+    <string name="app_name">Yalarasan</string>
+    <string name="brand_title_tamil">யாழரசன்</string>
+    <string name="brand_domain">www.yalarasan.lk</string>
+    <string name="brand_tagline">Sri Lanka · India · World · Culture</string>
+
+    <string name="nav_portal">Portal</string>
+    <string name="nav_headlines">Headlines</string>
+    <string name="nav_saved">Saved</string>
+    <string name="nav_settings">Settings</string>
+
+    <string name="cd_back">Go back</string>
+    <string name="cd_forward">Go forward</string>
+    <string name="cd_refresh">Refresh page</string>
+    <string name="cd_home">Portal home</string>
+    <string name="cd_bookmark">Bookmark page</string>
+    <string name="cd_bookmarked">Remove bookmark</string>
+    <string name="cd_share">Share link</string>
+    <string name="cd_open_browser">Open in browser</string>
+    <string name="cd_search">Search</string>
+    <string name="cd_clear_search">Clear search</string>
+    <string name="cd_delete_bookmark">Remove saved item</string>
+    <string name="cd_secure_site">HTTPS connection</string>
+    <string name="cd_yalarasan_banner">Yalarasan Jaffna editorial artwork</string>
+
+    <string name="portal_loading">Connecting to www.yalarasan.lk…</string>
+    <string name="portal_error_title">Unable to load yalarasan.lk</string>
+    <string name="portal_error_subtitle">Check your internet connection or retry loading the live site.</string>
+    <string name="portal_retry">Retry</string>
+    <string name="portal_view_saved">View Saved</string>
+    <string name="portal_saved_toast">Saved to bookmarks</string>
+    <string name="portal_removed_toast">Removed from bookmarks</string>
+
+    <string name="section_home">Home</string>
+    <string name="section_sri_lanka">Sri Lanka</string>
+    <string name="section_india">India</string>
+    <string name="section_world">World</string>
+    <string name="section_politics">Politics</string>
+    <string name="section_sports">Sports</string>
+    <string name="section_cinema">Cinema</string>
+    <string name="section_stories">Stories</string>
+    <string name="section_obituaries">Obituaries</string>
+
+    <string name="feed_search_hint">Search headlines…</string>
+    <string name="feed_all_categories">All</string>
+    <string name="feed_loading">Fetching live updates from yalarasan.lk…</string>
+    <string name="feed_unavailable_title">Live News Feed Unavailable</string>
+    <string name="feed_unavailable_body">yalarasan.lk did not return a WordPress JSON or RSS feed right now. Open the Live Web Portal to browse the website directly.</string>
+    <string name="feed_open_portal">Open Live Portal</string>
+    <string name="feed_retry">Retry Feed</string>
+    <string name="feed_cached_notice">Showing offline cached articles</string>
+    <string name="feed_read_more">Read article</string>
+
+    <string name="article_open_original">Open on yalarasan.lk</string>
+    <string name="article_not_found">Article could not be loaded.</string>
+
+    <string name="saved_title">Saved Reading</string>
+    <string name="saved_search_hint">Search saved articles &amp; links…</string>
+    <string name="saved_empty_title">No Saved Items Yet</string>
+    <string name="saved_empty_subtitle">Tap the bookmark icon on any page in the Portal or any story in Headlines to save it here for quick access.</string>
+    <string name="saved_undo">Undo</string>
+    <string name="saved_badge_article">Article</string>
+    <string name="saved_badge_webpage">Web Page</string>
+
+    <string name="settings_title">Settings</string>
+    <string name="settings_appearance">Appearance</string>
+    <string name="settings_theme_system">System</string>
+    <string name="settings_theme_light">Light</string>
+    <string name="settings_theme_dark">Dark</string>
+    <string name="settings_reader_size">Reader Text Size</string>
+    <string name="settings_launch_tab">Start Screen</string>
+    <string name="settings_cache_title">Offline Article Cache</string>
+    <string name="settings_cache_clear">Clear Cache</string>
+    <string name="settings_cache_cleared">Offline article cache cleared</string>
+    <string name="settings_about_title">About Yalarasan</string>
+    <string name="settings_about_body">Yalarasan (யாழரசன்) is a Tamil news and community portal delivering Sri Lanka, India, world news, cinema, sports, short stories, and obituaries at www.yalarasan.lk.</string>
+    <string name="settings_visit_website">Visit www.yalarasan.lk</string>
+</resources>
